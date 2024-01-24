@@ -49,3 +49,12 @@ E.g.:
     report_number: Int
   }
 ```
+
+- Add Sorting option to Discover page for each field: `site/gatsby-site/src/components/discover/SORTING_LISTS.js`
+
+E.g.:
+```
+value_ja: 'instant_search-ja_epoch_incident_date_desc',
+```
+
+- Run the tests. If tests fail, take a look at this [PR folder](https://github.com/responsible-ai-collaborative/aiid/tree/6142be5653a91469c0257f7f2556ddfa1532517e/site/gatsby-site/cypress/e2e) for reference.
