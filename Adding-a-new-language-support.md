@@ -38,3 +38,14 @@ E.g.:
 ```
 site/realm/data_sources/mongodb-atlas/translations/reports_ja/rules.json
 ```
+
+- Add Gatsby type definition to this file: `site/gatsby-site/typeDefs.js`
+
+E.g.:
+```
+  type mongodbTranslationsReportsJa implements Node {
+    title: String
+    text: String
+    report_number: Int
+  }
+```
