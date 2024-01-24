@@ -4,7 +4,12 @@ This [PR #2439 "Support JA locale"](https://github.com/responsible-ai-collaborat
 
 Follow these steps in order to add a new language to the site:
 
-- Add the new language code to the available languages `.env` variable `GATSBY_AVAILABLE_LANGUAGES`. E.g.: `GATSBY_AVAILABLE_LANGUAGES=en,es,fr,ja`
+- Add the new language code to the available languages `.env` variable `GATSBY_AVAILABLE_LANGUAGES`.
+
+E.g.: 
+```
+GATSBY_AVAILABLE_LANGUAGES=en,es,fr,ja
+```
 
 - Add language configuration to the i18n config file `site/gatsby-site/i18n/config.json`
 E.g.: 
@@ -21,3 +26,15 @@ E.g.:
 
 - Add all JSON files with the translations under the folder `site/gatsby-site/i18n/locales/[language code]`
 E.g: `site/gatsby-site/i18n/locales/ja/account.json`
+
+- Change `site/gatsby-site/src/components/i18n/LanguageSwitcher.js` code adding the new language to this statement:
+```
+const isBetaLocale = ({ code }) => code === 'fr' || code === 'ja';
+```
+
+- Add the Atlas rules file for the `translations/reports_[language code]` collection. Take a look at this [example file](https://github.com/responsible-ai-collaborative/aiid/blob/master/site/realm/data_sources/mongodb-atlas/translations/reports_en/rules.json).
+
+E.g.:
+```
+site/realm/data_sources/mongodb-atlas/translations/reports_ja/rules.json
+```
