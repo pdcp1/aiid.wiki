@@ -27,7 +27,7 @@ E.g.:
 - Add all JSON files with the translations under the folder `site/gatsby-site/i18n/locales/[language code]`
 E.g: `site/gatsby-site/i18n/locales/ja/account.json`
 
-- Change `site/gatsby-site/src/components/i18n/LanguageSwitcher.js` code adding the new language to this statement:
+- Add the new language to the site language switcher. Change `site/gatsby-site/src/components/i18n/LanguageSwitcher.js` code adding the new language to this statement:
 ```
 const isBetaLocale = ({ code }) => code === 'fr' || code === 'ja';
 ```
