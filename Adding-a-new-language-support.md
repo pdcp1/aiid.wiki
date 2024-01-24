@@ -19,4 +19,5 @@ E.g.:
   }
 ```
 
-- 
+- Add all JSON files with the translations under the folder `site/gatsby-site/i18n/locales/[language code]`
+E.g: `site/gatsby-site/i18n/locales/ja/account.json`
